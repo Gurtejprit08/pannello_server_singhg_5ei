@@ -1,0 +1,208 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.pannello {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Intestazione */
+.intestazione {
+  background-color: #1e3a5f;
+  color: white;
+  padding: 20px 24px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.intestazione h1 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+}
+
+.intestazione p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Riepilogo */
+.riepilogo {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.casella {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  text-align: left;
+  border: 1px solid #e2e8f0;
+}
+
+.casella .numero {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.casella .etichetta {
+  font-size: 11px;
+  color: #64748b;
+  line-height: 1.2;
+}
+
+/* Griglia Server */
+.lista-server h2,
+.evidenza h2,
+.lista-avvisi h2 {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.griglia-server {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+/* Card Server individuali */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #cbd5e1; /* Default */
+}
+
+/* Bordi laterali colorati in base allo stato */
+.card.ok {
+  border-left-color: #10b981; /* Verde */
+}
+
+.card.attenzione {
+  border-left-color: #f59e0b; /* Arancione / Giallo */
+}
+
+.card.critico {
+  border-left-color: #ef4444; /* Rosso */
+}
+
+.card.offline {
+  border-left-color: #94a3b8; /* Grigio */
+  background-color: #fafafa;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.nome-server {
+  font-weight: bold;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+/* Badge di stato */
+.badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.badge.ok { background-color: #10b981; }
+.badge.attenzione { background-color: #f59e0b; }
+.badge.critico { background-color: #ef4444; }
+.badge.offline { background-color: #94a3b8; }
+
+.card-body .ip {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0 0 10px 0;
+}
+
+.card-body p {
+  font-size: 13px;
+  margin: 4px 0;
+  color: #334155;
+}
+
+/* Server in evidenza */
+.evidenza {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.non-trovato {
+  color: #ef4444;
+  font-style: italic;
+}
+
+/* Sezione Avvisi */
+.avvisi {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 30px;
+}
+
+.avvisi.avvisi-vuoto {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
+
+.avvisi h2 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #92400e;
+}
+
+.avvisi.avvisi-vuoto h2 {
+  color: #065f46;
+}
+
+.avvisi p {
+  margin: 0;
+  font-size: 13px;
+  color: #b45309;
+}
+
+.avvisi.avvisi-vuoto p {
+  color: #047857;
+}
+
+/* Responsive di base per i box di riepilogo */
+@media (max-width: 900px) {
+  .riepilogo {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .griglia-server {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
